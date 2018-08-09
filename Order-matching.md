@@ -5,13 +5,22 @@ You need to implement an order matching system with command line interface.
 
 ### Basic scenario
 Your application should take buy/sell orders with [price] [quantity] attributes, matching orders and generate trades using the following rules:
-BUY - add buying order
-SELL - add selling order.
-Trade is processed automatically if there proper BUY orders and proper SELL orders and price of selling is less or equal price of buying. It is possible to partially process an order (e.g. order division). If there are equally profitable trades, the earliest order has a preference
-LIST command will display orders and trades list. 
-Order (BUY/SELL) should be displayed by capital letters with parameters after space.
-TRADE should be displayed by capital letters with parameters after space.
-Completed orders are not displayed. 
+
+1. **BUY** - add buying order
+
+2. **SELL** - add selling order.
+
+3. Trade is processed automatically if there proper **BUY** orders and proper **SELL** orders and price of selling is less or equal price of buying. 
+
+4. It is possible to partially process an order (e.g. order division). If there are equally profitable trades, the earliest order has a preference
+
+5. **LIST** command will display orders and trades list. 
+
+6. **Order (BUY/SELL)** should be displayed by capital letters with parameters after space.
+
+7. **TRADE** should be displayed by capital letters with parameters after space.
+
+8. Completed orders are not displayed. 
 
 ### Example 
 
