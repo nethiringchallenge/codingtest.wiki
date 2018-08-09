@@ -46,6 +46,6 @@ Easy extensibility of the main algorithm (adding new commands, implementation ad
 
 # Coding tasks:
 
-1. [Chat-bot](https://github.com/epamhiringchallenge/codingtest/wiki/Chat-bot)
-2. [Order Matching](https://github.com/epamhiringchallenge/codingtest/wiki/Order-matching)
-3. [Office space](https://github.com/epamhiringchallenge/codingtest/wiki/Office-space)
+1. [Chat-bot](https://github.com/nethiringchallenge/codingtest/wiki/Chat-bot)
+2. [Order Matching](https://github.com/nethiringchallenge/codingtest/wiki/Order-matching)
+3. [Office space](https://github.com/nethiringchallenge/codingtest/wiki/Office-space)
