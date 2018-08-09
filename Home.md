@@ -1,7 +1,12 @@
 # Repo and rules.
 
-After coding task completion participants must send his/her code to github.com under epamhiringchallenge organization. In order to do that participant should create his own repo under epamhiringchallenge org. Repo name should be name_surname. For example: ivan_petrov. After repo creation participant should submit his/her code in repo.
-
+After coding task completion participants must send his/her code to github.com under [nethiringchallenge](https://github.com/nethiringchallenge/) organization. In order to do that the participant should: 
+1. Send your GitHub username by the link: [https://epa.ms/nhc](https://epa.ms/nhc)
+2. Create new repo under [nethiringchallenge](https://github.com/nethiringchallenge/)
+![](https://drive.google.com/open?id=1Cbl-OGSGXZJGZglpL8ybZW02g45l0Pzf)
+3. Repo name should be name_surname and should be public. For example: ivan_petrov. 
+![](https://drive.google.com/open?id=1EM8Qa_m4gCUZ62ozeo3WcHYeVbA6Silt)
+4. After repo creation participant should submit his/her code in repo.
 
 # Score rules (from high to low priority):
 
