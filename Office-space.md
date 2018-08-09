@@ -7,7 +7,7 @@ It is known that for best performance:
 - Employees from one team should be sitting together
 - Employees from different project should not sit in one cubicle
 
-Taking into account that team size is usually up to 7 engineers application should produce seating which maximize 
+Taking into account that team size is 7 engineers application should produce seating which maximize 
 performance. As a result of seating solution number of free places should be minimal.
 
 All floors are equal.
