@@ -1,21 +1,21 @@
-Consider scenario when a company opens a new office. 
+Consider the scenario when a company opens a new office. 
 
-You have information number of employees, number of projects, number of teams in every project, number of cubicles (cubicle is a block of 4 tables) on every floor. 
+You have information number of employees, number of projects, number of teams in every project, the number of cubicles (cubicle is a block of 4 tables) on every floor. 
 
 It is known that for best performance:
 - Teams from one project should be placed together. (Close to each other and on the same floor if possible). 
 - Employees from one team should be sitting together
-- Employees from different project should not sit in one cubicle
+- Employees from the different project should not sit in one cubicle
 
-Taking into account that team size is 7 engineers application should produce seating which maximize 
+Taking into account that team size is 7 engineers application should produce seating which maximizes
 performance. As a result of seating solution number of free places should be minimal.
 
 All floors are equal.
-As a result your application should display project distribution by floors using convenient formatting.
-The application should be command line. 
+As a result, your application should display project distribution by floors using convenient formatting.
+The application should be the command line. 
 
 Output sample:
-We have project with 2,3, 6,8, 5 teams
+We have the project with 2,3, 6,8, 5 teams
 
 Every floor has 16 cubicles.
 
