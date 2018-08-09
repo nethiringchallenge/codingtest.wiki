@@ -44,7 +44,7 @@ Proper edge cases handling (big file, negative or big numbers) is a plus
 Easy extensibility of the main algorithm (adding new commands, implementation additional requirements) is a plus
 
 
-Coding tasks:
+# Coding tasks:
 
 1. [Chat-bot](https://github.com/epamhiringchallenge/codingtest/wiki/Chat-bot)
 2. [Order Matching](https://github.com/epamhiringchallenge/codingtest/wiki/Order-matching)
