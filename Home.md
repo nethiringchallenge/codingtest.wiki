@@ -7,7 +7,7 @@ After coding task completion participants must send his/her code to github.com u
 3. Repo name should be name_surname and should be public. For example: ivan_petrov. 
 ![](https://drive.google.com/open?id=1EM8Qa_m4gCUZ62ozeo3WcHYeVbA6Silt)
 4. After repo creation participant should submit his/her code in repo.
-![Screen1](https://drive.google.com/open?id=1Cbl-OGSGXZJGZglpL8ybZW02g45l0Pzf)
+
 # Score rules (from high to low priority):
 
 Task has been implemented correctly, all functions work.
