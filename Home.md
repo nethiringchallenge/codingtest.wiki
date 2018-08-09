@@ -15,33 +15,33 @@ error handling,
 best practices following.
 There are unit tests.
 More complicated scenarios are implemented
-Extensibility (additional commands, several input implementation, sophisticated output, etc)
+Extensibility (additional commands, several inputs implementation, sophisticated output, etc)
 
-Final decision on coding task result is taken by expert/tech reviewer. 
+The final decision on coding task result is taken by expert/tech reviewer. 
 Partially implemented tasks are also taken into consideration.
 
 
 # Function tests
 
-The solution should support command line verification: we run the program from command line, it asks command line parameters if needed and gives the result. 
+The solution should support command line verification: we run the program from the command line, it asks command line parameters if needed and gives the result. 
 
 
 # Code quality, readability, unit tests. 
 
-Experts verifies these aspects.
+Experts verify these aspects.
 Code standards may vary. You can use third-party libraries in your app. 
 You can use static code analysis. 
 
 
 unit tests is a plus
-clean code, following SOLID is a plus
+clean code, following SOLID, is a plus
 unit test covering edge cases is a plus
 using patterns (when needed!) is a plus
 extensibility is a plus
 
-Implementation of more complicated scenario is a plus
+Implementation of a more complicated scenario is a plus
 Proper edge cases handling (big file, negative or big numbers) is a plus
-Easy extensibility of main algorithm (adding new commands, implementation additional requirements) is a plus
+Easy extensibility of the main algorithm (adding new commands, implementation additional requirements) is a plus
 
 
 Coding tasks:
