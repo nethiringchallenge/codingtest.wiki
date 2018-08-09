@@ -4,18 +4,18 @@ Console chat bot needs to be implemented.
  
 ## Basic scenario.
   
-Application takes answer strategy and file with answers as input. 
-After initialization bot will start dialog from welcome phrase (default welcome) and waits for input.  
+The application takes the answer strategy and file with answers as input. 
+After initialization bot will start a dialog from the welcome phrase (default welcome) and waits for input.  
 Bot answer on every input should follow "answer strategy". 
 There are 3 answer strategies. You need to implement one of them and make it easy to add additional strategy if needed.
-* **rand** – random choice of answer; 
+* **rand** – random choice of the answer; 
 * **upseq** –  choose from top to bottom; 
 * **downseq** – choose from bottom to top; 
 
 Bot command line input should support two commands:
 
 **calculate**: math expression
-* Math expression only supports addition of to non-negative numbers
+* Math expression only supports the addition of to non-negative numbers
 
 * Math expression can have spaces
 * Right answer: Я тебя полюбил — я тебя научу:  %результат% 
@@ -75,16 +75,16 @@ Bot command line input should support two commands:
    
 ## Advanced scenario
 Add the following behavior: 
-If there is no activity for N seconds the following message should be post in chat: 
+If there is no activity for N seconds the following message should be posted in chat: 
 * На речке, на речке, на том бережо-очке, ку, Марусенька белые ыыыы!.. 
 Implement subtraction/multiplication/division calculate commands
 Implement other answers strategy
-Implement multi-line phrases support in dictionary
+Implement multi-line phrases support in the dictionary
  
  
 ## The following is taken into consideration
 * Commands error handling implementation
-* Error handling of invalid dictionary file (binary file instead of text file), spaces skipping 
+* Error handling of invalid dictionary file (binary file instead of the text file), spaces skipping 
 * Big dictionary performance optimization
 * Make it configurable chat bot special phrases
 * Additional configuration, ability to easily extend chat bot commands, add new strategies, expressions, etc.
