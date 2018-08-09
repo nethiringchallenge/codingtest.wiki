@@ -1,15 +1,11 @@
 # Repo and rules.
 
-![](https://raw.githubusercontent.com/nethiringchallenge/codingtest/master/screenshot_public.png)
-
-![](https://raw.githubusercontent.com/nethiringchallenge/codingtest/master/screenshot_repository.png)
-
 After coding task completion participants must send his/her code to github.com under [nethiringchallenge](https://github.com/nethiringchallenge/) organization. In order to do that the participant should: 
 1. Send your GitHub username by the link: [https://epa.ms/nhc](https://epa.ms/nhc) to have access to [nethiringchallenge](https://github.com/nethiringchallenge/) organization. 
 2. Create new repo under [nethiringchallenge](https://github.com/nethiringchallenge/)
-![](https://drive.google.com/open?id=1Cbl-OGSGXZJGZglpL8ybZW02g45l0Pzf)
+![](https://raw.githubusercontent.com/nethiringchallenge/codingtest/master/screenshot_public.png)
 3. Repo name should be name_surname and should be public. For example: ivan_petrov. 
-![](https://drive.google.com/open?id=1EM8Qa_m4gCUZ62ozeo3WcHYeVbA6Silt)
+![](https://raw.githubusercontent.com/nethiringchallenge/codingtest/master/screenshot_repository.png)
 4. After repo creation participant should submit his/her code in repo.
 
 # Score rules (from high to low priority):
