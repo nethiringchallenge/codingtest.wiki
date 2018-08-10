@@ -33,15 +33,14 @@ Code standards may vary. You can use third-party libraries in your app.
 You can use static code analysis. 
 
 
-unit tests is a plus
-clean code, following SOLID, is a plus
-unit test covering edge cases is a plus
-using patterns (when needed!) is a plus
-extensibility is a plus
-
-Implementation of a more complicated scenario is a plus
-Proper edge cases handling (big file, negative or big numbers) is a plus
-Easy extensibility of the main algorithm (adding new commands, implementation additional requirements) is a plus
+* Unit tests is a plus. 
+* Clean code, following SOLID, is a plus.
+* Unit test covering edge cases is a plus.
+* Using patterns (when needed!) is a plus.
+* Extensibility is a plus. 
+* Implementation of a more complicated scenario is a plus.
+* Proper edge cases handling (big file, negative or big numbers) is a plus.
+* Easy extensibility of the main algorithm (adding new commands, implementation additional requirements) is a plus.
 
 
 # Coding tasks:
