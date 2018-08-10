@@ -26,7 +26,7 @@ Your application should take buy/sell orders with [price] [quantity] attributes,
 
 BUY 90 100  order to buy 100 items for price 90
 
-SELL 50 100 order to sell 50 items with price 100
+SELL 50 100 order to sell 50 items with price 50
 
 SELL 50 110 - order to sell 110 items with price 50
 
