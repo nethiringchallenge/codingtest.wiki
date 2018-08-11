@@ -15,7 +15,7 @@ As a result, your application should display project distribution by floors usin
 The application should be the command line. 
 
 Output sample:
-We have the project with 2,3, 6,8, 5 teams
+We have the projects with 2,3, 6,8, 5 teams
 
 Every floor has 16 cubicles.
 
