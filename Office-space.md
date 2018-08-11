@@ -27,5 +27,5 @@ Floor 1 - project #4 (8 teams)
 
 Floor 2 - project #3 (6 teams); project #1 (2 teams)
 
-Floor 3 - project #5 (5 teams); project #3 (3 teams)
+Floor 3 - project #5 (5 teams); project #2 (3 teams)
 
